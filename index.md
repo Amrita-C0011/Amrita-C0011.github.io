@@ -16,6 +16,7 @@
 - [character in grid](gridcharacter)
 - [fireworks/particle demo](fireworksparticle)
 - [Ball OOP](balloop)
+- [connected nodes] (nodes)
 
 
 ## projects
